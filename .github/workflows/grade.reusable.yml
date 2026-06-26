@@ -97,7 +97,7 @@ jobs:
             build-essential cmake ccache libspdlog-dev
 
       - name: Restore ccache
-        uses: actions/cache@v5
+        uses: actions/cache@v6
         with:
           path: ~/.ccache
           key: ccache-${{ inputs.grader-ref }}-${{ matrix.slot }}-${{ hashFiles(format('{0}/{1}/**/*.c', inputs.workspace, matrix.folder)) }}
